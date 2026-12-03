@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "template_version": "phaser-v1",
+  "entry": "index.html",
+  "build_command": "npm run build",
+  "output_dir": "dist",
+  "description": "Versioned Phaser + TypeScript + Vite game workspace baseline"
+}
